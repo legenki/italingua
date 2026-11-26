@@ -182,11 +182,13 @@ modelo y el ejercicio de recordar la palabra a partir de su traducción.
 
 ## Заметки для App Review (Review Notes, en)
 
-Ответ на запрос Apple по Guideline 2.1 (2026-11-23): к заметкам нужна запись экрана с iPhone (вложение
-в «App Review Information → Attachment»).
+Текущий текст поля Notes (iOS 1.1, повторно отправлено 2026-11-26) — ответ на запрос Apple по Guideline 2.1.
+Вложение: `AppStore/review/italingua-ios.mp4` (запись из симулятора). Если Apple снова попросит запись
+с физического устройства, заменить вложение записью экрана с iPhone и поправить пункт 1.
+Для macOS — то же, вложение `AppStore/review/italingua-mac.mp4` (записано на Mac).
 
 ```
-1. Screen recording: attached to this submission (recorded on iPhone, latest iOS). It starts at launch and shows the Today screen, the lesson list, a lesson with its grammar rule, Flashcards, Fill in the blank, Translate a phrase, Reading and Statistics. The app has no account registration, login, user-generated content or paid content inside the app (it is a paid-upfront app with no In-App Purchases).
+1. Screen recording: attached to this submission (italingua-ios.mp4, recorded in the iOS 26 Simulator, iPhone 18 Pro Max). It starts at launch from the Home Screen and shows the Today screen, a lesson with its grammar rule, Flashcards, Fill in the word, Translate a phrase, Reading and Statistics. In the Simulator, Apple Intelligence is not available, so "Fill in the word" shows its loading state; on a supported device it generates the sentence on device. The app has no account registration, login, user-generated content or paid content inside the app (it is a paid-upfront app with no In-App Purchases).
 
 2. Purpose and audience: Italingua is an Italian course for beginners (CEFR A1–A2), aimed at adult self-learners, mainly speakers of Russian, English and Spanish (the interface is in these three languages). It solves the problem of learning Italian grammar and vocabulary in a structured way without a teacher or an internet connection: 40 lessons, 100 grammar topics explained in plain language and 1,900+ words with audio, plus spaced-repetition flashcards and exercises that check the learner's answers.
 
