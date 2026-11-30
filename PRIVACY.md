@@ -12,7 +12,7 @@ Italingua does not collect, share or sell personal data.
 - The microphone is used only for spoken answers. Speech is recognized on your device and is not stored.
 - Exercises are written on your device by Apple Intelligence; nothing is sent to the developer or third parties.
 
-Questions: [open an issue](https://github.com/legenki/italingua/issues).
+Questions: [andy@legenki.com](mailto:andy@legenki.com) · [Support](SUPPORT.md).
 
 ---
 
@@ -26,7 +26,7 @@ Italingua не собирает, не передаёт и не продаёт п
 - Микрофон используется только для голосовых ответов. Речь распознаётся на устройстве и не сохраняется.
 - Упражнения составляет Apple Intelligence на устройстве; ничего не отправляется разработчику или третьим лицам.
 
-Вопросы: [создайте issue](https://github.com/legenki/italingua/issues).
+Вопросы: [andy@legenki.com](mailto:andy@legenki.com) · [поддержка](SUPPORT.md#русский).
 
 ---
 
@@ -40,4 +40,4 @@ Italingua no recopila, comparte ni vende datos personales.
 - El micrófono se usa solo para las respuestas habladas. La voz se reconoce en el dispositivo y no se guarda.
 - Apple Intelligence crea los ejercicios en tu dispositivo; no se envía nada al desarrollador ni a terceros.
 
-Preguntas: [abre un issue](https://github.com/legenki/italingua/issues).
+Preguntas: [andy@legenki.com](mailto:andy@legenki.com) · [soporte](SUPPORT.md#español).

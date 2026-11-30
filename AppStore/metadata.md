@@ -17,7 +17,7 @@
 | Возрастной рейтинг | 4+ (нет пользовательского контента от других людей, нет веб-доступа; текст генерируется моделью на устройстве — в анкете ответить «нет» на все пункты) |
 | Авторские права | `© 2026 <имя владельца>` |
 | URL политики конфиденциальности | https://github.com/legenki/italingua/blob/main/PRIVACY.md |
-| URL поддержки | https://github.com/legenki/italingua/issues |
+| URL поддержки | https://github.com/legenki/italingua/blob/main/SUPPORT.md (почта andy@legenki.com, FAQ на en/ru/es) |
 | Маркетинговый URL | необязателен |
 
 ### Поиск в App Store (ASO, с версии 1.2)
