@@ -7,7 +7,7 @@
 
 | Поле | Значение |
 |---|---|
-| Имя | Italingua |
+| Имя | по локализациям (с версии 1.2): «Italingua: …» — бренд + поисковый запрос; см. разделы языков. В 1.0–1.1 — `Italingua` |
 | Bundle ID | `com.y6a9lrqdh7.italingua` (iOS + macOS — одна запись приложения, Universal Purchase) |
 | SKU | `italingua` |
 | Основной язык | Английский (English (U.S.)); русский и испанский — дополнительные локализации страницы |
@@ -19,6 +19,14 @@
 | URL политики конфиденциальности | https://github.com/legenki/italingua/blob/main/PRIVACY.md |
 | URL поддержки | https://github.com/legenki/italingua/issues |
 | Маркетинговый URL | необязателен |
+
+### Поиск в App Store (ASO, с версии 1.2)
+Индексируются только имя (вес больше всего), подзаголовок и ключевые слова; описание в поиске App Store не участвует.
+Слова из трёх полей комбинируются, поэтому не повторяются. Имя — «бренд + запрос» («Italingua: Learn Italian»):
+само «Italingua» никто не ищет, а App Store не делит слово на части. По общим запросам (learn italian) лидируют
+Duolingo/Babbel; реалистичная цель — узкие запросы (italian grammar/verbs/conjugation, aprender italiano gramática),
+рост — от оценок и отзывов. Имя, подзаголовок и ключевые слова меняются только с новой версией. Без лишних слов в имени
+(правило 2.3.7).
 
 ### App Privacy («Сбор данных»)
 Ответ: **«Данные не собираются»** (Data Not Collected). Прогресс хранится на устройстве и в частной базе CloudKit
@@ -32,15 +40,17 @@
 
 ## Русский (ru)
 
-**Подзаголовок (≤30):** Итальянский A1–A2 по урокам
+**Имя (≤30, с 1.2):** Italingua: итальянский язык
+
+**Подзаголовок (≤30):** Грамматика, слова и карточки
 
 **Рекламный текст (≤170):**
 40 уроков итальянского от нуля до A2: правила простыми словами, 1900+ слов с озвучкой и упражнения, которые
 Apple Intelligence составляет прямо на устройстве.
 
 **Ключевые слова (≤100 байт):**
-`итальянский,грамматика,слова,карточки,A1,A2,italiano`
-(кириллица — 2 байта на букву, поэтому слов меньше; Apple также учитывает слова из имени и подзаголовка)
+`учить,уроки,глаголы,курс,произношение,A1,A2,italiano`
+(кириллица — 2 байта на букву; слова из имени и подзаголовка здесь не повторяются — Apple комбинирует все три поля)
 
 **Описание:**
 Italingua — курс итальянского для начинающих: от алфавита и произношения до уровня A2.
@@ -82,14 +92,16 @@ Italingua — курс итальянского для начинающих: о�
 
 ## English (en)
 
-**Subtitle (≤30):** Italian A1–A2 lesson by lesson
+**Name (≤30, from 1.2):** Italingua: Learn Italian
+
+**Subtitle (≤30):** Grammar, Verbs & Flashcards
 
 **Promotional text (≤170):**
 40 Italian lessons from zero to A2: clear grammar, 1,900+ words with audio, and exercises written on your device
 by Apple Intelligence.
 
 **Keywords (≤100 bytes):**
-`italian,learn,grammar,vocabulary,flashcards,italy,beginner,A1,A2,verbs,pronunciation,course,italiano`
+`lessons,vocabulary,words,language,beginner,course,speak,conjugation,pronunciation,A1,A2,italy,ai`
 
 **Description:**
 Italingua is an Italian course for beginners — from the alphabet and pronunciation up to level A2.
@@ -132,14 +144,18 @@ exercise.
 
 ## Español (es)
 
-**Subtítulo (≤30):** Italiano A1–A2 por lecciones
+**Nombre (≤30, desde 1.2):** Italingua: Aprender italiano
+
+**Subtítulo (≤30):** Gramática, verbos y tarjetas
 
 **Texto promocional (≤170):**
 40 lecciones de italiano de cero a A2: gramática clara, más de 1900 palabras con audio y ejercicios creados en tu
 dispositivo por Apple Intelligence.
 
 **Palabras clave (≤100 bytes):**
-`italiano,aprender,gramática,vocabulario,tarjetas,italia,principiante,A1,A2,verbos,curso`
+`lecciones,vocabulario,palabras,idioma,curso,principiante,hablar,conjugación,pronunciación,A1,A2`
+(тот же набор — в Spanish (Mexico) и Spanish (Spain): американский App Store индексирует и es-MX, это почти вдвое
+больше ключевых слов для США; Испания — es-ES)
 
 **Descripción:**
 Italingua es un curso de italiano para principiantes: desde el alfabeto y la pronunciación hasta el nivel A2.
